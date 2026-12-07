@@ -19,9 +19,9 @@
     "release": "changeset publish"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.5",
-    "@changesets/cli": "^3.0.3",
-    "turbo": "^2.11.10",
+    "@biomejs/biome": "^2.6.10",
+    "@changesets/cli": "^3.1.0",
+    "turbo": "^2.11.13",
     "typescript": "^6.0.3"
   },
   "pnpm": {
